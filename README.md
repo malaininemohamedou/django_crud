@@ -14,9 +14,4 @@ A beginner-friendly project to learn Django by building a Student Management CRU
 
 ## 📝 Django Concepts Learned
 
-### 1. **Models** (`models.py`)
-```python
-class Student(models.Model):
-    name = models.CharField(max_length=100)
-    email = models.EmailField()
-    age = models.IntegerField()
+
